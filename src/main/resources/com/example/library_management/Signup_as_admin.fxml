@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="778.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.Signup_as_admin">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="542.0" layoutX="450.0" layoutY="150.0" stroke="BLACK" strokeType="INSIDE" width="627.0">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.48235294222831726" green="0.24705882370471954" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.5">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.48235294222831726" green="0.24705882370471954" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill></Rectangle>
+      <Label layoutX="590.0" layoutY="200.0" text="Admin Signup">
+         <font>
+            <Font name="Algerian" size="45.0" />
+         </font>
+      </Label>
+      <TextField fx:id="nameTextField" layoutX="601.0" layoutY="299.0" promptText="Enter your name">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="passwordTextField" layoutX="601.0" layoutY="369.0" promptText="Enter password">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="confirmPasswordTextField" layoutX="601.0" layoutY="448.0" promptText="Confirm password">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </TextField>
+      <Button fx:id="signupButton" layoutX="676.0" layoutY="537.0" mnemonicParsing="false" onAction="#onSignupButtonClick" prefHeight="61.0" prefWidth="159.0" style="-fx-background-color: white; -fx-border-color: black;" text="Sign up">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Button>
+      <Label fx:id="validityLabel" layoutX="640.0" layoutY="626.0">
+         <font>
+            <Font size="25.0" />
+         </font></Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="68.0" layoutX="450.0" layoutY="692.0" stroke="BLACK" strokeType="INSIDE" width="627.0" />
+      <Button fx:id="homeButton" layoutX="657.0" layoutY="708.0" mnemonicParsing="false" onAction="#onHomeButtonClick" text="Go to home page">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

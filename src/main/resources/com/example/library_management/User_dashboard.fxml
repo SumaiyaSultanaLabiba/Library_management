@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="895.0" prefWidth="1148.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.User_dashboard">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="653.0" layoutX="384.0" layoutY="80.0" stroke="BLACK" strokeType="INSIDE" width="750.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="269.0" layoutX="384.0" layoutY="80.0" stroke="BLACK" strokeType="INSIDE" width="750.0">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.9368420839309692" green="0.6840682029724121" blue="0.4476023316383362" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.006729475100942127">
+                     <color>
+                        <Color red="0.9368420839309692" green="0.6840682029724121" blue="0.4476023316383362" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.31578946113586426" green="0.2889668643474579" blue="0.265497088432312" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Rectangle>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="384.0" layoutX="384.0" layoutY="349.0" stroke="BLACK" strokeType="INSIDE" width="750.0">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.48235294222831726" green="0.24705882370471954" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.006729475100942127">
+                     <color>
+                        <Color red="0.3176470696926117" green="0.29019609093666077" blue="0.2666666805744171" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.48235294222831726" green="0.24705882370471954" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Rectangle>
+      <Label fx:id="dashboardLabel" layoutX="555.0" layoutY="106.0" text="user dashboard">
+         <font>
+            <Font name="Algerian" size="45.0" />
+         </font>
+      </Label>
+      <Button fx:id="searchBooksByAuthorButton" layoutX="408.0" layoutY="392.0" mnemonicParsing="false" onAction="#onSearchBooksByAuthorButtonClick" prefHeight="85.0" prefWidth="337.0" style="-fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40; -fx-background-color: #daa060;" text="Search books by author">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="searchBooksByTitleButton" layoutX="799.0" layoutY="393.0" mnemonicParsing="false" onAction="#onSearchBooksByTitleButtonClick" style="-fx-background-color: #edc9af; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="Search books by title">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="viewAvailableBooksButton" layoutX="408.0" layoutY="505.0" mnemonicParsing="false" onAction="#onViewAvailableBooksButtonClick" style="-fx-background-color: #d2b48c; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="View available books">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="borrowBookButton" layoutX="408.0" layoutY="610.0" mnemonicParsing="false" onAction="#onBorrowBookButtonClick" style="-fx-background-color: #edc9af; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="Borrow book">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="returnBookButton" layoutX="683.0" layoutY="610.0" mnemonicParsing="false" onAction="#onReturnBookButtonClick" style="-fx-background-color: #daa060; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="Return book">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="logoutButton" layoutX="967.0" layoutY="610.0" mnemonicParsing="false" onAction="#onLogoutButtonClick" style="-fx-background-color: #d2b48c; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="Logout">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+      <Label fx:id="welcomeLabel" layoutX="408.0" layoutY="221.0">
+         <font>
+            <Font name="Algerian" size="30.0" />
+         </font>
+      </Label>
+      <Button fx:id="categoriesButton" layoutX="788.0" layoutY="505.0" mnemonicParsing="false" onAction="#onCategoriesButtonClick" style="-fx-background-color: #daa060; -fx-background-radius: 50; -fx-border-radius: 50; -fx-padding: 30 40 30 40;" text="View Books by Category">
+         <font>
+            <Font name="Algerian" size="20.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>
