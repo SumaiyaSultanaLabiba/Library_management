@@ -4,7 +4,7 @@ package FileHandling;
 import java.io.*;
 
 public class UserFile {
-    private static final String FILE_NAME = "D:\\Library_management\\data\\admin-user-info";
+    private static final String FILE_NAME = "data/admin-user-info";
 
     synchronized public static boolean validateUser( String role,String username, String password) throws IOException {
         File file=new File(FILE_NAME);

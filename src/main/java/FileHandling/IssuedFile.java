@@ -7,7 +7,7 @@ import java.util.List;
 import process.IssuedBook;
 
 public class IssuedFile {
-    private static final String FILE_NAME = "D:\\Library_management\\data\\issuedbooks";
+    private static final String FILE_NAME = "data/issuedbooks";
 
 
     synchronized public static boolean addIssuedBook(IssuedBook issuedBook) throws IOException {

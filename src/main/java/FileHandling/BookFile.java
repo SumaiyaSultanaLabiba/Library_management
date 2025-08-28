@@ -9,7 +9,7 @@ import java.util.List;
 import process.Book;
 
 public class BookFile {
-    private static final String FILE_NAME = "D:\\Library_management\\data\\books";
+    private static final String FILE_NAME = "data/books";
 
     synchronized public static boolean addBook(Book book) {
         if(doesBookExist(book.getId())) return false;

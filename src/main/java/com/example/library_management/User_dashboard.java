@@ -91,7 +91,6 @@ public class User_dashboard {
     @FXML
     protected void onCategoriesButtonClick() throws IOException {
         Image backgroundImage = new Image(getClass().getResourceAsStream("/library.jpg"));
-
         BackgroundImage background = new BackgroundImage(
                 backgroundImage,
                 BackgroundRepeat.NO_REPEAT,

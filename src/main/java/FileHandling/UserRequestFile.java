@@ -9,7 +9,7 @@ import java.util.List;
 import process.UserRequest;
 
 public class UserRequestFile {
-    private static final String FILE_NAME = "D:\\Library_management\\data\\user_signup_request";
+    private static final String FILE_NAME = "data/user_signup_request";
 
     synchronized public static void addRequest(UserRequest userRequest) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(FILE_NAME, true))) {
